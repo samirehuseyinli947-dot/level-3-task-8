@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int x;
+    cout << "ədəd daxil edin:";
+    cin >> x;
+    int əks=0;
+    int n=1;
+    while(x>0){
+        n=x%10;
+        x=x/10;
+        əks=əks*10+n;
+    }
+    cout <<"əks=" << əks;
+return 0;
+}
